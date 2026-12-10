@@ -12,15 +12,15 @@
     "My Master's Recital Recording:":
       "Enregistrement de mon récital de maîtrise :",
     "Sean is an in-demand upright and electric bass player currently based in Montreal.":
-      "Sean est un contrebassiste et bassiste électrique très demandé, actuellement établi à Montréal.",
+      "Sean est un contrebassiste et bassiste électrique formidable, actuellement établi à Montréal.",
     "He has been playing relentlessly since his early teens, going on to study with such teachers as Buster Williams, Jay Anderson, and Quincy Davis during his Master's studies at Manhattan School of Music and his undergraduate studies at University of Manitoba.":
-      "Il joue sans relâche depuis son adolescence et a étudié auprès de professeurs tels que Buster Williams, Jay Anderson et Quincy Davis au cours de ses études au University of Manitoba et à la Manhattan School of Music.",
+      "Il joue régulièrement depuis son adolescence et a étudié auprès de professeurs tels que Buster Williams, Jay Anderson et Quincy Davis au cours de ses études au University of Manitoba et à la Manhattan School of Music.",
     "A versatile bassist, he is also known for his melodicism, groove and dedication to serving the music. This has led to countless performance and recording opportunities with awarding winning artists throughout Canada, the USA, Georgia, and a tour in Colombia. He is also a prolific composer and an enthusiastic educator.":
       "Bassiste polyvalent, il est également reconnu pour son sens mélodique, son groove et son engagement au service de la musique. Cela lui a valu de nombreuses occasions de performance et d’enregistrement avec des artistes primés au Canada, aux États-Unis, en Géorgie et une tournée en Colombie. Il est aussi un compositeur prolifique et un pédagogue enthousiaste.",
-    "He is currently developing is own trio project, and co-leading an instrumental project with guitarist David Lemyre. He is also a band member of Salome Perli, Peter Madsen, Sun Fantasia, Kuluse Souriante, Santiago Ferrer Tio and Jomale.":
-      "Il développe actuellement son propre projet de trio et co-dirige un projet instrumental avec le guitariste David Lemyre. Il est également membre des formations de Salome Perli, Peter Madsen, Sun Fantasia, Kuluse Souriante, Santiago Ferrer Tio et Jomale.",
+    "He is currently developing is own trio project, and co-leading an instrumental project with guitarist David Lemyre. He is also a band member of Salome Perli, Peter Madsen, Sun Fantasia, Kuluse Souriante, Santiago Ferrer Trio and Jomale.":
+      "Il développe actuellement son propre projet de trio et co-dirige un projet instrumental avec le guitariste David Lemyre. Il est également membre des formations de Salome Perli, Peter Madsen, Sun Fantasia, Kuluse Souriant, Santiago Ferrer Trio et Jomale.",
     "Upright Bassist • Electric Bassist • Composer • Educator":
-      "Contrebassiste • Bassiste électrique • Compositeur • Éducateur",
+      "Contrebassiste • Bassiste électrique • Compositeur • Professeur",
     "Ear Training": "Formation musicale",
     "Interactive web app for harmony ear training and algorithmic music generation based on chess notation":
       "Application web interactive pour l’entraînement auditif harmonique et la génération algorithmique de musique à partir de la notation échiquéenne",
